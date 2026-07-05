@@ -25849,6 +25849,18 @@ PrefabInstance:
       propertyPath: m_ConstrainProportionsScale
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 5552430098112667563, guid: 8c57d2d8f048cb04ca4a74196adb6750, type: 3}
+      propertyPath: m_SpriteTilingProperty.pivot.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5552430098112667563, guid: 8c57d2d8f048cb04ca4a74196adb6750, type: 3}
+      propertyPath: m_SpriteTilingProperty.oldSize.x
+      value: 0.77
+      objectReference: {fileID: 0}
+    - target: {fileID: 5552430098112667563, guid: 8c57d2d8f048cb04ca4a74196adb6750, type: 3}
+      propertyPath: m_SpriteTilingProperty.oldSize.y
+      value: 2.21
+      objectReference: {fileID: 0}
     - target: {fileID: 7169286530454551327, guid: 8c57d2d8f048cb04ca4a74196adb6750, type: 3}
       propertyPath: m_Name
       value: MainCharacter
